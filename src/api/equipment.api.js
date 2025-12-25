@@ -1,7 +1,6 @@
 import { toast } from "react-toastify";
 
-// const BASE_URL = "http://localhost:3000/api/equipment/";
-const BASE_URL = "https://equip-tracker-backend.vercel.app/api/equipment/"
+const BASE_URL = import.meta.env.VITE_BASE_API
 
 export const getEquipment = async () => {
   try {
